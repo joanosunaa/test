@@ -16,7 +16,7 @@ Arc&Co Arquitectura és un estudi d’arquitectura especialitzat en projectes re
   - Atraure nous clients i col·laboracions a través d’una presència online professional.
 
 
-Integrar presència en xarxes socials (Instagram i Pinterest) per difusió de projectes.
+- Integrar presència en xarxes socials (Instagram i Pinterest) per difusió de projectes.
 
 - Requeriments tècnics identificats:
 
