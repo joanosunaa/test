@@ -7,37 +7,33 @@ Arc&Co Arquitectura és un estudi d’arquitectura especialitzat en projectes re
 
 - Objectius principals de la web:
 
-Mostrar de manera clara i elegant els projectes realitzats.
+  - Mostrar de manera clara i elegant els projectes realitzats.
 
 
-Optimitzar la visualització de contingut multimèdia (galeries d’imatges amb suport WebP).
+  - Optimitzar la visualització de contingut multimèdia (galeries d’imatges amb suport WebP).
 
 
-Atraure nous clients i col·laboracions a través d’una presència online professional.
+  - Atraure nous clients i col·laboracions a través d’una presència online professional.
 
 
 Integrar presència en xarxes socials (Instagram i Pinterest) per difusió de projectes.
 
 - Requeriments tècnics identificats:
 
-Hosting multimèdia amb CDN per agilitzar la càrrega de contingut visual.
+  - Hosting multimèdia amb CDN per agilitzar la càrrega de contingut visual.
 
 
 -Objectius principals de la web:
 
-Suport per galeries i imatges en format WebP.
+  - Suport per galeries i imatges en format WebP.
 
+  - SSL per seguretat i confiança.
 
-SSL per seguretat i confiança.
+  - Capacitat per gestionar fins a 3.000 visites mensuals (creixement previst 0,4).
 
+  - 12 bústies de correu per comunicació amb clients i col·laboradors.
 
-Capacitat per gestionar fins a 3.000 visites mensuals (creixement previst 0,4).
-
-
-12 bústies de correu per comunicació amb clients i col·laboradors.
-
-
-Plataforma que permet actualitzacions fàcils dels projectes i nous continguts.
+  - Plataforma que permet actualitzacions fàcils dels projectes i nous continguts.
 
 
 ## 2. Anàlisi de dominis
